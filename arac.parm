@@ -1,0 +1,14 @@
+# VARSAYIM: 5,3 kg (11,7 lb) quad, 30 derece yatışta 20 m/s. Gerçek aracın test verisiyle değiştirilecek.
+SIM_FRM_MASS 5.3
+SIM_FRM_REF_SPD 20
+SIM_FRM_REF_ANG 30
+SIM_FRM_DISCAREA 0.657
+# Batarya: 6 adet 6S1P 21700 paket (paket başına 21,6 V x 4,5 Ah = 97 Wh < 100 Wh), toplam 27 Ah / 583 Wh
+SIM_FRM_BAT_VOLT 25.2
+SIM_FRM_BAT_CAP 27
+SIM_FRM_BAT_RES 0.02
+SIM_BATT_VOLTAGE 25.2
+SIM_BATT_CAP_AH 27
+# Askıda güç ~566 W: 4,5 kg'da ~444 W varsayımı, ağırlığın 1,5. kuvvetiyle ölçeklendi
+SIM_FRM_REF_VOLT 22.2
+SIM_FRM_REF_AMP 25.5

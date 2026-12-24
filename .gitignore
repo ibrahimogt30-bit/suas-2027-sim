@@ -1,0 +1,10 @@
+__pycache__/
+.venv*/
+cikti/
+gozcu/build/
+gozcu/ucuncu/onnxruntime-*/
+gozcu/model/
+sim/modeller/
+sim/veri/*
+!sim/veri/naip.jpg
+!sim/veri/naip_genis.jpg
